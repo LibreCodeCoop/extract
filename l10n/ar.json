@@ -1,10 +1,32 @@
 { "translations": {
+    "Oops something went wrong." : "عذرًا، حدث خطأ ما.",
+    "Unsupported archive type" : "نوع أرشيف غير مدعوم",
+    "Invalid extraction folder name" : "اسم مجلد الاستخراج غير صالح",
     "File not found" : "تعذر العثور على الملف",
+    "Destination folder already exists" : "مجلد الوجهة موجود مسبقًا",
+    "Failed to inspect RAR contents" : "تعذّر فحص محتويات RAR",
+    "Failed to inspect archive contents" : "تعذّر فحص محتويات الأرشيف",
+    "Archive contains too many files" : "يحتوي الأرشيف على عدد كبير جدًا من الملفات",
+    "Archive contains an invalid filename" : "يحتوي الأرشيف على اسم ملف غير صالح",
+    "Could not prepare extraction directory" : "تعذّر تجهيز مجلد الاستخراج",
+    "Could not extract archive" : "تعذّر استخراج الأرشيف",
+    "Could not prepare extracted filename" : "تعذّر تجهيز اسم الملف المستخرج",
+    "Cannot open Rar file" : "تعذّر فتح ملف Rar",
+    "Could not extract RAR archive" : "تعذّر استخراج أرشيف RAR",
+    "Could not read RAR entry" : "تعذّرت قراءة عنصر RAR",
+    "Failed to read archive index" : "تعذّرت قراءة فهرس الأرشيف",
     "Zip extension is not available" : "الامتداد ZIP غير مُتاحٍ حاليّاً",
     "Cannot open Zip file" : "لم يُمكن فتح ملف ZIP",
+    "Failed to inspect Zip contents" : "تعذّر فحص محتويات Zip",
+    "Archive contains duplicate filenames" : "يحتوي الأرشيف على أسماء ملفات مكررة",
+    "Could not extract Zip archive" : "تعذّر استخراج أرشيف Zip",
     "Extract" : "استخراج",
     "Extract archive from the web interface" : "استخراج الأرشيف من خلال واجهة الويب",
+    "Extract archive" : "استخراج الأرشيف",
+    "Destination folder" : "مجلد الوجهة",
     "Folder name" : "اسم المجلد",
-    "Cancel" : "Cancel"
+    "Cancel" : "Cancel",
+    "Extraction failed" : "فشل الاستخراج",
+    "Extract…" : "استخراج…"
 },"pluralForm" :"nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;"
 }
