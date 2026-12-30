@@ -15,7 +15,7 @@
     "Archive exceeds the allowed extraction size" : "Arkivet överskrider den maximala storleken vid uppackning",
     "Archive contains an invalid filename" : "Arkivet innehåller ett ogiltigt filnamn",
     "Could not prepare extraction directory" : "Det gick inte att förbereda uppackningsmappen",
-    "Zstandard extraction requires zstd or full 7z version 24.01 or newer" : "För att packa upp Zstandard-arkiv krävs zstd eller fullversionen av 7z 24.01 eller senare",
+    "Zstandard extraction requires zstd or full 7z version 24.01 or newer" : "För att packa upp Zstandard-arkiv krävs zstd eller fullversionen av 7z, version 24.01 eller senare",
     "Could not inspect Zstandard archive with full 7z" : "Det gick inte att läsa innehållet i Zstandard-arkivet med fullversionen av 7z",
     "Could not extract archive" : "Det gick inte att packa upp arkivet",
     "Could not prepare extracted filename" : "Det gick inte att förbereda filnamnet på den uppackade filen",
