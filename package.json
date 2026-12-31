@@ -32,7 +32,11 @@
     "not ios_saf 11"
   ],
   "overrides": {
-    "js-yaml": "4.3.2"
+    "htmlparser2": "^12.0.0",
+    "js-yaml": "^4.3.3",
+    "webdav": {
+      "minimatch": "^11.0.31"
+    }
   },
   "dependencies": {
     "@mdi/svg": "^7.4.47",
@@ -54,8 +58,8 @@
     "@playwright/test": "1.66.1",
     "esbuild-loader": "^4.3.0",
     "openapi-typescript": "^7.13.0",
-    "ts-loader": "^10.0.0",
-    "typescript": "^7.1.2",
+    "ts-loader": "^9.5.4",
+    "typescript": "^5.9.3",
     "vite": "^8.3.8"
   },
   "engines": {
