@@ -64,7 +64,7 @@ final class DecoderProcess {
 		fclose($pipes[0]);
 		stream_set_blocking($pipes[1], false);
 		stream_set_blocking($pipes[2], false);
-		return new self($process, $pipes, $isolated);
+		return new self($process, [1 => $pipes[1], 2 => $pipes[2]], $isolated);
 	}
 
 	/**
@@ -127,8 +127,10 @@ final class DecoderProcess {
 	/** Always tear down the process group and release every pipe. */
 	public function close(): int {
 		$this->stopProcess();
-		fclose($this->pipes[1]);
-		fclose($this->pipes[2]);
+		foreach ($this->pipes as $pipe) {
+			fclose($pipe);
+		}
+		$this->pipes = [];
 		$closedCode = proc_close($this->process);
 		if (($this->exitCode === null || $this->exitCode < 0) && $closedCode >= 0) {
 			$this->exitCode = $closedCode;

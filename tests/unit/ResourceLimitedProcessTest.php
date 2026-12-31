@@ -67,7 +67,6 @@ final class ResourceLimitedProcessTest extends TestCase {
 		self::assertSame(['success' => false, 'reason' => 'timeout'], $result);
 	}
 
-
 	public function testRejectsStagedSymbolicLinks(): void {
 		if (!function_exists('symlink')) {
 			self::markTestSkipped('Symbolic links are unavailable on this platform');
@@ -77,7 +76,6 @@ final class ResourceLimitedProcessTest extends TestCase {
 		], $this->directory, 50, 2, 3);
 		self::assertSame(['success' => false, 'reason' => 'symlink'], $result);
 	}
-
 
 	public function testLargeStdoutDoesNotBlockAValidDecoder(): void {
 		$result = ResourceLimitedProcess::run(
@@ -130,7 +128,6 @@ final class ResourceLimitedProcessTest extends TestCase {
 		);
 		self::assertSame(['success' => true, 'reason' => '', 'output' => "Path = normal.txt\nSize = 5\n"], $result);
 	}
-
 
 	public function testTimeoutStopsChildProcessInIsolatedSession(): void {
 		if (!function_exists('posix_kill') || !is_executable('/usr/bin/setsid')) {

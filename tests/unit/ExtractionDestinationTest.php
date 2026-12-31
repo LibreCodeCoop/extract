@@ -140,7 +140,6 @@ final class ExtractionDestinationTest extends TestCase {
 		self::assertSame($destination, $resolve->invoke($controller, '/', 'reports/2026', true));
 	}
 
-
 	/**
 	 * A custom nested destination is imported through Nextcloud's files API,
 	 * even when the archive lives on non-local object storage such as S3.

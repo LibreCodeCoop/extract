@@ -16,7 +16,7 @@ use OCP\EventDispatcher\IEventListener;
 use OCP\Util;
 
 /**
- * @template-implements IEventListener<LoadAdditionalScriptsEvent>
+ * @template-implements IEventListener<Event>
  */
 final class LoadExtractActions implements IEventListener {
 	#[\Override]

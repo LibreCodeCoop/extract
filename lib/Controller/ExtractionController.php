@@ -8,7 +8,6 @@ namespace OCA\Extract\Controller;
  */
 
 use OCA\Extract\ResponseDefinitions;
-
 use OCA\Extract\Service\ExtractionService;
 use OCP\AppFramework\Http;
 use OCP\AppFramework\Http\Attribute\ApiRoute;
@@ -17,11 +16,8 @@ use OCP\AppFramework\Http\DataResponse;
 use OCP\Files\File;
 use OCP\Files\Folder;
 use OCP\Files\IFilenameValidator;
-
 use OCP\Files\InvalidPathException;
-
 use OCP\Files\IRootFolder;
-
 use OCP\Files\NotFoundException;
 use OCP\Files\NotPermittedException;
 use OCP\IL10N;
