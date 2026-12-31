@@ -20,7 +20,7 @@ OC.L10N.register(
     "Zstandard extraction requires zstd or full 7z version 24.01 or newer" : "För att packa upp Zstandard-arkiv krävs zstd eller fullversionen av 7z, version 24.01 eller senare",
     "Could not inspect Zstandard archive with full 7z" : "Det gick inte att läsa innehållet i Zstandard-arkivet med fullversionen av 7z",
     "Could not extract archive" : "Det gick inte att packa upp arkivet",
-    "Could not prepare extracted filename" : "Det gick inte att förbereda filnamnet på den uppackade filen",
+    "Could not prepare extracted filename" : "Det gick inte att förbereda filnamnet för den uppackade filen",
     "RAR extraction requires unrar, the PHP rar extension, or the full 7z binary" : "För att packa upp RAR-arkiv krävs unrar, PHP-tillägget rar eller den fullständiga versionen av 7z",
     "Cannot open Rar file" : "Det går inte att öppna RAR-filen",
     "Encrypted RAR archives are not supported" : "Krypterade RAR-arkiv stöds inte",
@@ -41,7 +41,7 @@ OC.L10N.register(
     "Choose a folder name or a relative path inside the current directory." : "Välj ett mappnamn eller en relativ sökväg i den aktuella katalogen.",
     "Destination folder" : "Målmapp",
     "Folder name" : "Mappnamn",
-    "Enter a valid relative path without parent-directory components." : "Ange en giltig relativ sökväg utan komponenter som refererar till överordnade kataloger.",
+    "Enter a valid relative path without parent-directory components." : "Ange en giltig relativ sökväg utan hänvisningar till överordnade kataloger.",
     "Cancel" : "Avbryt",
     "Extraction failed" : "Uppackningen misslyckades",
     "Extract…" : "Packa upp…"
